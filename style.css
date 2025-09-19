@@ -1,0 +1,174 @@
+body {
+    margin: 0;
+    text-align: center;
+    font-family: 'Lora', serif;
+    color: #fff;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-bottom: 3px solid white;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+}
+
+.line {
+    width: 700px;
+    height: 3px;
+    background-color: #ffffff;
+    margin-left: 85px;
+    border: none;
+}
+
+.content-home {
+    margin-top: 140px;
+}
+
+.content-home h1 {
+    font-size: 50px;
+    font-weight: 700;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 6px black;
+}
+
+.content-home h3 {
+    font-size: 22px;
+    margin: 15px;
+    font-family: 'Times New Roman', Times, serif;
+    text-shadow: 1px 1px 4px black;
+}
+
+.content-home p {
+    font-size: 18px;
+    font-style: italic;
+    text-shadow: 1px 2px 3px black;
+}
+
+.topic-header img {
+    width: 80px;
+    height: 50px;
+    margin-left: 90px;
+}
+
+.topic-navbar {
+    margin-left: 500px;
+    display: flex;
+    gap: 30px;
+}
+
+.topic-title {
+    text-align: left;
+    font-size: 41px;
+    margin-left: 75px;
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 6px rgb(0, 0, 0);
+}
+
+.topic-content {
+    display: flex;
+    gap: 130px;
+    padding-left: 115px;
+}
+
+.topic-left p {
+    margin-top: 30px;
+    text-align: justify;
+    color: #F5F5DC;
+    width: 610px;
+    background-color: #75975eaf;
+    font-size: 17px;
+    padding: 10px;
+}
+
+.topic-right img {
+    width: 475px;
+    border: 2px solid #75975eaf;
+    margin-right: 150px;
+    box-shadow: 2px 2px 3px #171616;
+}
+
+.topic-right p {
+    text-align: justify;
+    color: #F5F5DC;
+    background-color: #75975eaf;
+    font-size: 17px;
+    padding: 10px;
+    margin-right: 140px;
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-left: 525px;
+}
+
+.navitem a {
+    text-decoration: none;
+    padding: 6px 18px;
+    color: white;
+    font-size: 16px;
+    font-style: italic;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.topic-page {
+    background-image: url("images/backgroundtopic.png");
+}
+
+.about-page {
+    background-image: url("https://i.pinimg.com/1200x/2e/ee/56/2eee566424c1f35fbeacf85496b4b6e7.jpg");
+    background-size: 2800px;
+}
+
+.home-page {
+    background-image: url("https://i.pinimg.com/1200x/84/e3/fa/84e3fa2774bc65c0c4c1d0b45bdad652.jpg");
+}
+
+.about-text {
+    background-color: #658354a8;
+    text-align: justify;
+    color: #d3cec5;
+    margin-left: 77px;
+    margin-right: 40px;
+    margin-top: -20px;
+    padding: 10px;
+    font-size: 17px;
+}
+
+.about-img {
+    width: 740px;
+    height: 500px;
+    margin-left: 50px;
+}
+
+.about-title {
+    margin-top: 80px;
+    margin-left: 790px;
+    font-size: 60px;
+    text-shadow: 2px 2px 6px black;
+}
+
+.about-img-text {
+    display: flex;
+}
+
+.navactive a {
+    color: #4CAF50;
+}
+
+.navactive-border a {
+    border: 2px solid #ffffff;
+}
